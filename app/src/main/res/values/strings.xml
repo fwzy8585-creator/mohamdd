@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ميقات</string>
+    <string name="app_subtitle">مواقيت الصلاة والتقويم الهجري والأذان</string>
+    <string name="channel_adhan_name">الأذان ومواقيت الصلاة</string>
+    <string name="channel_adhan_desc">تنبيهات الأذان الكاملة عند دخول وقت كل صلاة</string>
+    <string name="channel_adhan_fajr_name">أذان الفجر</string>
+    <string name="channel_adhan_fajr_desc">تنبيه أذان صلاة الفجر بنغمة هادئة</string>
+    <string name="channel_reminder_name">تذكير قبل الصلاة</string>
+    <string name="channel_reminder_desc">تذكير لطيف قبل دخول وقت الصلاة</string>
+    <string name="channel_silent_name">تنبيه صامت للصلاة</string>
+    <string name="channel_silent_desc">إشعار واهتزاز فقط عند دخول وقت الصلاة</string>
+    <string name="tab_prayers">المواقيت</string>
+    <string name="tab_calendar">التقويم</string>
+    <string name="tab_qibla">القبلة</string>
+    <string name="tab_settings">التنبيهات</string>
+</resources>
